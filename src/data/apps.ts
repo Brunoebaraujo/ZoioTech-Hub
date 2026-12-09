@@ -42,6 +42,18 @@ export const apps: AppEntry[] = [
     githubUrl: 'https://github.com/Brunoebaraujo/GPBR_3D_Model',
   },
   {
+    id: 'handling-simulator',
+    name: 'Handling Simulator',
+    description: 'Compare o envase, o estoque e a expedição de MB6 e tambores.',
+    categories: ['work'],
+    status: 'online',
+    icon: 'tco',
+    accent: '#4f8cff',
+    tags: ['goodpack', 'tco', 'simulação', 'logística', 'MB6', 'tambor'],
+    appUrl: 'https://brunoebaraujo.github.io/TCO-Simulator/handling.html',
+    githubUrl: 'https://github.com/Brunoebaraujo/TCO-Simulator',
+  },
+  {
     id: 'tco-engine',
     name: 'TCO Engine',
     description: 'Análise comercial de Total Cost of Ownership com suporte de IA.',
