@@ -102,6 +102,18 @@ export const apps: AppEntry[] = [
     githubUrl: 'https://github.com/Brunoebaraujo/Guerras_Egipcias',
   },
   {
+    id: 'vtex',
+    name: 'VTEX',
+    description: 'Virtual Table Experience — mesa virtual de RPG para gerenciar campanhas, personagens e cenas.',
+    categories: ['games'],
+    status: 'online',
+    icon: 'vtt',
+    accent: '#eac044',
+    tags: ['rpg', 'vtt', 'mesa virtual', 'campanhas', 'zombicide'],
+    appUrl: 'https://brunoebaraujo.github.io/VTEX/',
+    githubUrl: 'https://github.com/Brunoebaraujo/VTEX',
+  },
+  {
     id: 'auris-quest',
     name: 'Auris Quest',
     description: 'Missões, desafios e recompensas para gamificação familiar.',
