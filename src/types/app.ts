@@ -27,4 +27,5 @@ export interface AppEntry {
   tags: string[]
   appUrl?: string
   githubUrl?: string
+  secondaryLink?: { label: string; url: string }
 }
