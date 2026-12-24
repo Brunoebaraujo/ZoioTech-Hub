@@ -37,6 +37,13 @@ export function AppCard({ app }: { app: AppEntry }) {
             </a>
           )}
         </div>
+        {app.secondaryLink && (
+          <div className="app-actions">
+            <a className="open-button" href={app.secondaryLink.url} target="_blank" rel="noreferrer">
+              {app.secondaryLink.label} <ExternalLink size={15} />
+            </a>
+          </div>
+        )}
       </div>
     </article>
   )
